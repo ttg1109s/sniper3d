@@ -16,6 +16,8 @@ Phát triển game bắn tỉa 3D theo chiến dịch, ưu tiên trải nghiệm
 | [04-technical-architecture.md](./04-technical-architecture.md) | Kiến trúc, module, dữ liệu, GLB pipeline, lưu trữ và bảo mật |
 | [05-roadmap-and-backlog.md](./05-roadmap-and-backlog.md) | Milestone, sprint, thứ tự phụ thuộc và tiêu chí nghiệm thu |
 | [06-quality-performance-release.md](./06-quality-performance-release.md) | Hiệu năng mobile, QA, thiết bị mục tiêu và phát hành |
+| [07-repository-audit.md](./07-repository-audit.md) | Kết quả audit repository và các điều kiện còn thiếu để bắt đầu phát triển |
+| [08-web-platform-decision.md](./08-web-platform-decision.md) | Quyết định game chạy trên trình duyệt, stack prototype và kiến trúc web |
 
 ## Trạng thái và giả định
 
